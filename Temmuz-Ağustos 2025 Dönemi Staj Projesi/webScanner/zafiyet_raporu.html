@@ -1,0 +1,71 @@
+
+        <!DOCTYPE html>
+        <html lang="tr">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Web Zafiyet Tarayıcısı Raporu</title>
+            <style>
+                body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; margin: 20px; }
+                .container { max-width: 900px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+                h1, h2 { color: #0056b3; }
+                .summary { background: #f4f4f4; padding: 15px; border-left: 5px solid #0056b3; margin-bottom: 20px; }
+                .vulnerability { margin-bottom: 30px; }
+                .vulnerability h3 { color: #e74c3c; }
+                .vulnerability ul { list-style-type: none; padding: 0; }
+                .vulnerability li { background: #f9f9f9; border: 1px solid #ddd; padding: 10px; margin-bottom: 5px; border-radius: 4px; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>Web Zafiyet Tarayıcısı - Final Rapor</h1>
+                <p>Tarama tamamlandı ve tüm bulgular aşağıda listelenmiştir.</p>
+
+                <div class="summary">
+                    <h2>Tarama Özeti</h2>
+                    <p>Toplam Gezilen Link Sayısı: 10</p>
+                    <p>Bulunan SQL Enjeksiyonu Zafiyeti Sayısı: 10</p>
+                    <p>Bulunan XSS Zafiyeti Sayısı: 37</p>
+                    <p>Bulunan Hassas Dosya Zafiyeti Sayısı: 31</p>
+                    <p>Bulunan Komut Enjeksiyonu Zafiyeti Sayısı: 0</p>
+                    <p>Bulunan E-posta Adresi Sayısı: 1</p>
+                </div>
+
+                <div class="vulnerability">
+                    <h2>SQL Enjeksiyonu Zafiyetleri</h2>
+                    <ul>
+                        <li>http://testphp.vulnweb.com/artists.php?artist=1' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/listproducts.php?cat=1' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/listproducts.php?artist=1' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/product.php?pic=1' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/product.php?pic=2' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/product.php?pic=3' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/product.php?pic=4' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/product.php?pic=5' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/product.php?pic=7' (sqlmap ile DOĞRULANDI)</li><li>http://testphp.vulnweb.com/artists.php?artist=2' (sqlmap ile DOĞRULANDI)</li>
+                    </ul>
+                </div>
+
+                <div class="vulnerability">
+                    <h2>XSS Zafiyetleri</h2>
+                    <ul>
+                        <li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/artists.php?artist=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/listproducts.php?cat=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/guestbook.php (Form - name)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/listproducts.php?artist=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/product.php?pic=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/showimage.php?file=./pictures/1.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/product.php?pic=2%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/showimage.php?file=./pictures/2.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/product.php?pic=3%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/showimage.php?file=./pictures/3.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/product.php?pic=4%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/showimage.php?file=./pictures/4.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/product.php?pic=5%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/showimage.php?file=./pictures/5.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/product.php?pic=7%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/showimage.php?file=./pictures/7.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)</li><li>http://testphp.vulnweb.com/artists.php?artist=2%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li><li>http://testphp.vulnweb.com/hpp/?pp=12%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E</li>
+                    </ul>
+                </div>
+
+                <div class="vulnerability">
+                    <h2>Hassas Dosya Zafiyetleri</h2>
+                    <ul>
+                        <li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/.htaccess</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.env</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.env.local</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/robots.txt</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.git/config</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/backup.zip</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/dump.sql</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/config.yml</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/sitemap.xml</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.htaccess</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/web.config</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.env</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.env.local</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/robots.txt</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.git/config</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/backup.zip</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/dump.sql</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/config.yml</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/sitemap.xml</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.htaccess</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/web.config</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.env</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.env.local</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/robots.txt</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.git/config</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/backup.zip</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/dump.sql</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/config.yml</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/sitemap.xml</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.htaccess</li><li>http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/web.config</li>
+                    </ul>
+                </div>
+
+                <div class="vulnerability">
+                    <h2>Komut Enjeksiyonu Zafiyetleri</h2>
+                    <ul>
+                        
+                    </ul>
+                </div>
+
+                <div class="vulnerability">
+                    <h2>E-posta Adresleri</h2>
+                    <ul>
+                        
+                    </ul>
+                </div>
+            </div>
+        </body>
+        </html>
+        

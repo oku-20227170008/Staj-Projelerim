@@ -1,0 +1,474 @@
+{
+    "tarama_tamamlandi": true,
+    "sql_injection_zafiyetleri": {
+        "toplam_adet": 10,
+        "url_listesi": [
+            "http://testphp.vulnweb.com/artists.php?artist=1' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/listproducts.php?cat=1' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/listproducts.php?artist=1' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/product.php?pic=1' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/product.php?pic=2' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/product.php?pic=3' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/product.php?pic=4' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/product.php?pic=5' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/product.php?pic=7' (sqlmap ile DO\u011eRULANDI)",
+            "http://testphp.vulnweb.com/artists.php?artist=2' (sqlmap ile DO\u011eRULANDI)"
+        ]
+    },
+    "xss_zafiyetleri": {
+        "toplam_adet": 37,
+        "url_listesi": [
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/artists.php?artist=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/listproducts.php?cat=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/guestbook.php (Form - name)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/listproducts.php?artist=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/product.php?pic=1%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/showimage.php?file=./pictures/1.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/product.php?pic=2%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/showimage.php?file=./pictures/2.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/product.php?pic=3%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/showimage.php?file=./pictures/3.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/product.php?pic=4%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/showimage.php?file=./pictures/4.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/product.php?pic=5%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/showimage.php?file=./pictures/5.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/product.php?pic=7%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/showimage.php?file=./pictures/7.jpg%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/search.php?test=query (Form - searchFor)",
+            "http://testphp.vulnweb.com/artists.php?artist=2%27%3B--%3E%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E",
+            "http://testphp.vulnweb.com/hpp/?pp=12%3Cscript%3Ealert%28%27XSS%27%29%3C/script%3E"
+        ]
+    },
+    "hassas_dosya_zafiyetleri": {
+        "toplam_adet": 31,
+        "url_listesi": [
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/.htaccess",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.env",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.env.local",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/robots.txt",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.git/config",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/backup.zip",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/dump.sql",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/config.yml",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/sitemap.xml",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/.htaccess",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/web.config",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.env",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.env.local",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/robots.txt",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.git/config",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/backup.zip",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/dump.sql",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/config.yml",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/sitemap.xml",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/.htaccess",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/web.config",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.env",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.env.local",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/robots.txt",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.git/config",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/backup.zip",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/dump.sql",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/config.yml",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/sitemap.xml",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/.htaccess",
+            "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/web.config"
+        ]
+    },
+    "gizli_dizinler": {
+        "toplam_adet": 0,
+        "dizin_listesi": []
+    },
+    "http_baslik_bulgulari": {
+        "toplam_adet": 33,
+        "bulgu_listesi": [
+            {
+                "url": "http://testphp.vulnweb.com/artists.php?artist=1",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/listproducts.php?cat=1",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/index.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/categories.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/artists.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/disclaimer.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/cart.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/guestbook.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/AJAX/index.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/listproducts.php?artist=1",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/login.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/userinfo.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/privacy.php",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/product.php?pic=1",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/showimage.php?file=./pictures/1.jpg",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/product.php?pic=2",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/showimage.php?file=./pictures/2.jpg",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/product.php?pic=3",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/showimage.php?file=./pictures/3.jpg",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/product.php?pic=4",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/showimage.php?file=./pictures/4.jpg",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/product.php?pic=5",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/showimage.php?file=./pictures/5.jpg",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/product.php?pic=7",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/showimage.php?file=./pictures/7.jpg",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/artists.php?artist=2",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/Mod_Rewrite_Shop/",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/hpp/",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/network-attached-storage-dlink/1/",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/web-camera-a4tech/2/",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/Mod_Rewrite_Shop/Details/color-printer/3/",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            },
+            {
+                "url": "http://testphp.vulnweb.com/hpp/?pp=12",
+                "bulgular": [
+                    "Sunucu bilgisi if\u015fa edildi: nginx/1.19.0",
+                    "Kullan\u0131lan teknoloji bilgisi if\u015fa edildi: PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+                    "'X-Frame-Options' ba\u015fl\u0131\u011f\u0131 eksik. Clickjacking sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Content-Security-Policy' ba\u015fl\u0131\u011f\u0131 eksik. XSS ve veri enjeksiyonu sald\u0131r\u0131lar\u0131n\u0131 azalt\u0131r.",
+                    "'X-Content-Type-Options' ba\u015fl\u0131\u011f\u0131 eksik. MIME-sniffing sald\u0131r\u0131lar\u0131na kar\u015f\u0131 koruma sa\u011flar.",
+                    "'Strict-Transport-Security' ba\u015fl\u0131\u011f\u0131 eksik. HTTPS \u00fczerinden zorunlu ba\u011flant\u0131 sa\u011flar."
+                ]
+            }
+        ]
+    },
+    "e_posta_adresleri": {
+        "toplam_adet": 1,
+        "url_listesi": [
+            "wvs@acunetix.com"
+        ]
+    }
+}
